@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#18372E">
+    <meta name="description" content="24 razones para sonreír. Un pequeño detalle para alguien especial.">
+    <title>24 razones para sonreír ♡</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="lights" aria-hidden="true">
+        <span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span>
+    </div>
+
+    <header class="hero">
+        <div class="hero-decoration" aria-hidden="true">✦</div>
+
+        <p class="eyebrow">UNA NAVIDAD ESPECIAL</p>
+        <h1>24 razones para <span>sonreír</span></h1>
+        <p class="hero-description">
+            Veinticuatro pequeños detalles, preparados especialmente para ti.
+        </p>
+
+        <div class="hero-divider">
+            <span></span>
+            <span class="divider-heart">♡</span>
+            <span></span>
+        </div>
+
+        <p class="hero-note">Abre una sorpresa cada día de diciembre</p>
+    </header>
+
+    <main>
+        <section class="calendar-section">
+            <div class="section-heading">
+                <p class="eyebrow">DEL 1 AL 24 DE DICIEMBRE</p>
+                <h2>Tu calendario de Adviento</h2>
+                <p>Cada día guarda algo especial para ti.</p>
+            </div>
+
+            <div class="calendar" id="calendar" aria-label="Calendario de Adviento">
+                <!-- Los 24 días se generan desde JavaScript -->
+            </div>
+
+            <p class="calendar-footer">
+                Hecho con cariño, para ti <span>♡</span>
+            </p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>Una pequeña sorpresa para alguien extraordinario.</p>
+        <span>✦ 24 razones para sonreír ✦</span>
+    </footer>
+
+    <!-- Ventana de las sorpresas -->
+    <div class="modal" id="surprise-modal" aria-hidden="true">
+        <div class="modal-backdrop" id="modal-backdrop"></div>
+
+        <section
+            class="modal-card"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="surprise-title"
+        >
+            <button
+                class="close-modal"
+                id="close-modal"
+                type="button"
+                aria-label="Cerrar sorpresa"
+            >×</button>
+
+            <div class="modal-decoration" aria-hidden="true">✦</div>
+
+            <p class="modal-day" id="surprise-day">DÍA 1</p>
+            <h2 id="surprise-title">Una sorpresa para ti</h2>
+
+            <div class="modal-divider">
+                <span></span> ♡ <span></span>
+            </div>
+
+            <div class="surprise-content" id="surprise-content">
+                <!-- El contenido se genera desde JavaScript -->
+            </div>
+
+            <p class="surprise-footer" id="surprise-footer">
+                Con cariño ♡
+            </p>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
