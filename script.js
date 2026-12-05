@@ -5,7 +5,7 @@
 // false = modo de pruebas: los 24 días están disponibles.
 // true  = modo de publicación: se desbloquean según la fecha.
 
-const ENABLE_DATE_LOCK = false;
+const ENABLE_DATE_LOCK = true;
 
 // =====================================================
 // CONFIGURACIÓN DE FECHAS
